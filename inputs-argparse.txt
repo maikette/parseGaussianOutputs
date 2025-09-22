@@ -1,0 +1,17 @@
+--verbose
+
+--parentDirectory
+C:\Laptop-Projects\DFT-Dyes\MLdyes_05102025\dye4
+
+--fileNames
+all 
+
+--outputDirectory
+processed
+
+--dataFileType
+out  
+
+--groupSuffixes
+_ground
+_excited

@@ -1,0 +1,7 @@
+*.csv
+/*.csv
+*.pyc
+/*.pyc
+\*.pyc
+TESTDATA\*
+TESTDATA/*

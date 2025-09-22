@@ -1,0 +1,13 @@
+2024-07-31T16:02:58.105717  |   STARTING NOW...
+2024-07-31T16:02:58.112721  |   VERSION: 1.4
+2024-07-31T16:02:58.122808  |   INFO: Raw Passed Arugments: Namespace(parentDirectory='', outputDirectory='outputs', fileNames='all', dataFileType='out', groupTypes=[], groupPrefixes=[], groupSuffixes=[], groupNotes=[], groupSolvents=[], groupSolventMethods=[], verbose=False)
+2024-07-31T16:02:58.131955  |   INFO: Cleaned Passed Arugments: Namespace(parentDirectory='', outputDirectory='outputs', fileNames='all', dataFileType='out', groupTypes=[], groupPrefixes=[], groupSuffixes=[], groupNotes=[], groupSolvents=[], groupSolventMethods=[], verbose=False)
+2024-07-31T16:02:58.148447  |   INFO: 'all' option detected for file names. Taking file names from the first group.
+2024-07-31T16:02:58.163484  |   INFO: File names determined: 
+2024-07-31T16:02:58.174416  |   INFO: No sub group types provided. 
+2024-07-31T16:02:58.187940  |   INFO: No sub group prefixes provided. 
+2024-07-31T16:02:58.197518  |   INFO: No sub group suffixes provided. 
+2024-07-31T16:02:58.209590  |   INFO: No sub group solvents provided. 
+2024-07-31T16:02:58.224724  |   INFO: No sub group solvent methods provided. 
+2024-07-31T16:02:58.242290  |   INFO: No sub group notes provided. 
+2024-07-31T16:02:58.251815  |   ERROR: Dataframe is empty; No data was found.
